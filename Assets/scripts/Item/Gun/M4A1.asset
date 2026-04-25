@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ce5256a66f996740b0f114f9ecb7ec3, type: 3}
+  m_Name: M4A1
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  itemName: M4A1
+  icon: {fileID: -3671728971713473824, guid: 6f0b290460cf6ec469839d0cbdaaafc4, type: 3}
+  categoryIcon: {fileID: -2778999986470505082, guid: 9de1094feaa03044b98dde44242c7930, type: 3}
+  itemType: 2
+  isStackable: 0
+  description: 
+  weight: 1
+  supportedAttachments: 0200000003000000040000000100000005000000
+  damage: 6.5
+  fireRate: 0.3
+  range: 1
+  isMelee: 0
+  magazineSize: 30
+  reloadTime: 1
+  requiredAmmoItem: {fileID: 0}
+  recoilStrength: 0.8
+  penetrationAmount: 1
+  weightPenalty: 0
+  visionBonus: 0
+  bulletPrefab: {fileID: 7551289890338318434, guid: 80322899a42266e42b14e722ce002c05, type: 3}
+  shootSound: {fileID: 8300000, guid: 499b819360b787a4f871793c1f463a99, type: 3}
+  reloadSound: {fileID: 0}
+  emptySound: {fileID: 0}
+  inGameSprite: {fileID: 1089225307962756590, guid: 87460f6ff53d8464399900880b39054d, type: 3}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ce5256a66f996740b0f114f9ecb7ec3, type: 3}
+  m_Name: M1014
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  itemName: M1014
+  icon: {fileID: -2152955291254837597, guid: 765a5b3bfea598140980068904b65fd3, type: 3}
+  categoryIcon: {fileID: -2778999986470505082, guid: 9de1094feaa03044b98dde44242c7930, type: 3}
+  itemType: 2
+  isStackable: 0
+  description: 
+  weight: 1
+  supportedAttachments: 04000000
+  damage: 45
+  fireRate: 0.8
+  range: 1
+  isMelee: 0
+  magazineSize: 7
+  reloadTime: 1
+  requiredAmmoItem: {fileID: 0}
+  recoilStrength: 0.8
+  penetrationAmount: 1
+  weightPenalty: 0
+  visionBonus: 0
+  bulletPrefab: {fileID: 7551289890338318434, guid: 80322899a42266e42b14e722ce002c05, type: 3}
+  shootSound: {fileID: 8300000, guid: 499b819360b787a4f871793c1f463a99, type: 3}
+  reloadSound: {fileID: 0}
+  emptySound: {fileID: 0}
+  inGameSprite: {fileID: 7070661131795556931, guid: e01c5f6c40baa67468ce2fb99f74734f, type: 3}

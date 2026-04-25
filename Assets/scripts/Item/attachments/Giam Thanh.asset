@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e5132d7a8c58bb478278ec28ed5bd39, type: 3}
+  m_Name: Giam Thanh
+  m_EditorClassIdentifier: Assembly-CSharp::AttachmentData
+  itemName: giam thanh
+  icon: {fileID: 6859760124863660894, guid: 78eb1024908bdb0488b15063adf89505, type: 3}
+  categoryIcon: {fileID: 7211886163637073548, guid: 61bd3dbe1d13def4c9e0346e08c9ccb9, type: 3}
+  itemType: 9
+  isStackable: 0
+  description: 
+  weight: 0
+  attachmentType: 2
+  recoilReduction: 0
+  visionBonus: 0
+  magazineBonus: 0
+  reloadSpeedBonus: 0

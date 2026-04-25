@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ce5256a66f996740b0f114f9ecb7ec3, type: 3}
+  m_Name: AWM
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  itemName: AWM
+  icon: {fileID: 6524162131105952148, guid: 2361b6542be23b04e9d82bb229029597, type: 3}
+  categoryIcon: {fileID: -2778999986470505082, guid: 9de1094feaa03044b98dde44242c7930, type: 3}
+  itemType: 2
+  isStackable: 0
+  description: 
+  weight: 1
+  supportedAttachments: 010000000200000004000000
+  damage: 100
+  fireRate: 4
+  range: 1
+  isMelee: 0
+  magazineSize: 5
+  reloadTime: 1
+  requiredAmmoItem: {fileID: 11400000, guid: dd5601a4bf6174f4b86a3fa514324adf, type: 2}
+  recoilStrength: 1
+  penetrationAmount: 1
+  weightPenalty: 0
+  visionBonus: 0
+  bulletPrefab: {fileID: 7551289890338318434, guid: 80322899a42266e42b14e722ce002c05, type: 3}
+  shootSound: {fileID: 0}
+  reloadSound: {fileID: 0}
+  emptySound: {fileID: 0}
+  inGameSprite: {fileID: 4532097585892698541, guid: ab31a12180870424a90ae4b37b839c98, type: 3}

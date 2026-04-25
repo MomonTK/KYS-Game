@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ce5256a66f996740b0f114f9ecb7ec3, type: 3}
+  m_Name: SUNGCOI
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  itemName: "S\xFAng c\u1ED1i"
+  icon: {fileID: -3994728829668412379, guid: e76ca697b4471354a86807f4f49e8b32, type: 3}
+  categoryIcon: {fileID: -2778999986470505082, guid: 9de1094feaa03044b98dde44242c7930, type: 3}
+  itemType: 2
+  isStackable: 0
+  description: 
+  weight: 1
+  supportedAttachments: 
+  damage: 1
+  fireRate: 1
+  range: 1
+  isMelee: 0
+  magazineSize: 1
+  reloadTime: 1
+  recoilStrength: 1
+  bulletPrefab: {fileID: 7551289890338318434, guid: 80322899a42266e42b14e722ce002c05, type: 3}
+  shootSound: {fileID: 0}
+  inGameSprite: {fileID: -3728126758869474826, guid: b8184be75b5be8c4487cbfd03ae45fdf, type: 3}
